@@ -1,0 +1,40 @@
+## Build outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio tooling and user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+## JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+
+## Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Crash logs and memory dumps
+*.tlog
+*.log
+*.mdmp
+*.hdmp
+
+## macOS / Windows OS artifacts
+.DS_Store
+Thumbs.db
